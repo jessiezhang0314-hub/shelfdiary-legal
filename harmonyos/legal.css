@@ -1,0 +1,26 @@
+:root{color-scheme:light dark;--bg:#ffffff;--fg:#1a1c1c;--muted:#6e6e73;--line:#e2e2e2;--code:#f3f3f4;--accent:#2e2e2e}
+@media (prefers-color-scheme:dark){:root{--bg:#131313;--fg:#e3e5e5;--muted:#9c9b93;--line:#2f2f2f;--code:#232222;--accent:#e3e5e5}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);
+ font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+ -webkit-text-size-adjust:100%}
+.wrap{max-width:720px;margin:0 auto;padding:40px 20px 80px}
+h1{font-size:26px;line-height:1.35;margin:0 0 24px}
+h2{font-size:19px;margin:38px 0 12px;padding-top:4px}
+h3{font-size:16px;margin:26px 0 10px}
+p{margin:0 0 14px}
+strong{font-weight:600}
+hr{border:0;border-top:1px solid var(--line);margin:30px 0}
+ul,ol{margin:0 0 14px;padding-left:22px}
+li{margin-bottom:7px}
+code{background:var(--code);padding:1px 5px;border-radius:3px;font-size:.9em}
+a{color:var(--accent)}
+.tw{overflow-x:auto;margin:0 0 16px}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--code);font-weight:600;white-space:nowrap}
+.nav{margin:0 0 28px;padding-bottom:16px;border-bottom:1px solid var(--line);font-size:14px}
+.nav a{margin-right:14px;color:var(--muted);text-decoration:none}
+.nav a:hover{color:var(--fg);text-decoration:underline}
+footer{margin-top:50px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+table{display:block;overflow-x:auto}
